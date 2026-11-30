@@ -38,6 +38,13 @@ builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
+// S12: защищает клиентов от MIME-sniffing для всех HTTP-ответов API.
+app.Use(async (context, next) =>
+{
+    context.Response.Headers["X-Content-Type-Options"] = "nosniff";
+    await next();
+});
+
 using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<CampusPassDbContext>();

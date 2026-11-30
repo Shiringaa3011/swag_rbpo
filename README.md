@@ -7,6 +7,9 @@
 - [`THREAD_MODEL.md`](THREAD_MODEL.md) — модель угроз `T-*`
 - [`design-decisions.md`](design-decisions.md) — проектные решения безопасности `D-*`
 - [`S06_EVIDENCE.md`](S06_EVIDENCE.md) — подтверждение серверной валидации мероприятия
+- [`S12_EVIDENCE.md`](S12_EVIDENCE.md) — DAST CampusPass и повторная проверка
+- [`findings-register.md`](findings-register.md) — единый реестр находок и пробелов проверок
+- [`automated-verification-chain.md`](automated-verification-chain.md) — цепочка DAST-исправления
 - [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) — вклад участников
 - [`AI_USAGE.md`](AI_USAGE.md) — использование генеративного ИИ
 

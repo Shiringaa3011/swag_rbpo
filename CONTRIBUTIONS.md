@@ -16,6 +16,7 @@
 | `AI_USAGE.md` | Выбрал и обосновал технологический стек с помощью ИИ, зафиксировал проверку выбора | `AI_USAGE.md` |
 | Подтверждение после S06 | Подтвердила серверную фильтрацию черновиков по цепочке `T-07 → SR-07 → D-05`; добавила и проверила инварианты создания мероприятия | `S06_EVIDENCE.md`, `tests/CampusPass.Api.Tests/EventValidationTests.cs` |
 | Воспроизводимая проверка S08 | Адаптировала каркас S08 к CampusPass: зафиксировала SDK и зависимости, настроила сборку/тесты с CI-свидетельством, образ и Compose-стенд с проверками готовности | `.github/workflows/`, `Dockerfile`, `docker-compose.yml`, `global.json`, `README.md` |
+| DAST и реестр S12 | Настроила изолированный анонимный ZAP-проход CampusPass, подтвердила и исправила отсутствие `X-Content-Type-Options`, выполнила повторную проверку и зафиксировала пробел аутентифицированной области | `dast/`, `S12_EVIDENCE.md`, `findings-register.md`, `automated-verification-chain.md` |
 
 ## M3
 
