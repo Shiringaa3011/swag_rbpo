@@ -1,0 +1,43 @@
+env:
+  contexts:
+    - name: campuspass
+      urls:
+        - http://api:8080
+      includePaths:
+        - 'http://api:8080/(health|info|api/events|swagger/.*)'
+  parameters:
+    failOnError: true
+    failOnWarning: true
+    progressToStdout: true
+    maxDuration: 210
+jobs:
+  - type: openapi
+    parameters:
+      apiUrl: http://api:8080/swagger/v1/swagger.json
+      targetUrl: http://api:8080
+      context: campuspass
+      maxMessages: 20
+  - type: requestor
+    requests:
+      - name: health
+        url: http://api:8080/health
+        method: GET
+        responseCode: 200
+      - name: public-information
+        url: http://api:8080/info
+        method: GET
+        responseCode: 200
+      - name: published-events
+        url: http://api:8080/api/events
+        method: GET
+        responseCode: 200
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 2
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk/reports
+      reportFile: anon.json
+      reportTitle: CampusPass anonymous DAST
+      displayReport: false
