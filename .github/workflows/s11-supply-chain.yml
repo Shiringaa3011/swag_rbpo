@@ -1,0 +1,43 @@
+name: S11 Supply-chain checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  supply-chain:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Record checked version
+        shell: bash
+        run: |
+          mkdir -p Evidence/s11
+          {
+            echo "checked_commit=$(git rev-parse HEAD)"
+            echo "event_commit=$GITHUB_SHA"
+            echo "run_id=$GITHUB_RUN_ID"
+            echo "run_attempt=$GITHUB_RUN_ATTEMPT"
+            echo "event=$GITHUB_EVENT_NAME"
+          } > Evidence/s11/run-info.txt
+
+      - name: Create SBOM and scan dependencies and image
+        run: bash scripts/s11-scan.sh
+
+      - name: Upload S11 evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: s11-evidence-${{ github.sha }}-${{ github.run_attempt }}
+          path: Evidence/s11/
+          if-no-files-found: warn
+          retention-days: 30
