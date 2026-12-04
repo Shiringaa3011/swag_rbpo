@@ -7,6 +7,7 @@
 - [`THREAD_MODEL.md`](THREAD_MODEL.md) — модель угроз `T-*`
 - [`design-decisions.md`](design-decisions.md) — проектные решения безопасности `D-*`
 - [`S06_EVIDENCE.md`](S06_EVIDENCE.md) — подтверждение серверной валидации мероприятия
+- [`api-examples.http`](api-examples.http) — примеры запросов к API (VS Code, REST Client)
 - [`S09_EVIDENCE.md`](S09_EVIDENCE.md) — S09: проверка SAST и истории Git на секреты, первичные результаты и ограничения
 - [`S09_FINDINGS.md`](S09_FINDINGS.md) — S09: реестр решений и контекстных проверок
 - [`S11_EVIDENCE.md`](S11_EVIDENCE.md) — SBOM, SCA и проверка контейнерного образа
@@ -52,6 +53,8 @@ docker compose exec api dotnet CampusPass.Api.dll --healthcheck
 
 Параметр `APP_LABEL` в `.env` — публичная настройка. Измените его, повторите `docker compose up --build --wait --wait-timeout 180` и сверьте ответ `/info`. Значения PostgreSQL в `.env.example` предназначены только для изолированного локального стенда.
 
+`api` опубликован только на `127.0.0.1` через сеть `campuspass_public`; PostgreSQL и ZAP находятся в изолированной сети `campuspass_internal` без выхода наружу.
+
 Остановка без удаления данных: `docker compose down`. Полный сброс учебной базы: `docker compose down --volumes`.
 
 ### GitHub Actions
@@ -60,6 +63,19 @@ docker compose exec api dotnet CampusPass.Api.dll --healthcheck
 - `S08 Container check` запускается вручную и проверяет Compose-стенд, HTTP-ответы, непривилегированного пользователя образа и отсутствие `.env` в контейнере.
 
 Фактический статус GitHub Actions подтверждается только прогоном после публикации изменений; локальные тесты его не заменяют.
+
+## S07: контроль доступа и интеграционные тесты
+
+Проверки SR-01…SR-07 запускают приложение целиком на реальном PostgreSQL. Подключение задаётся переменной `CAMPUSPASS_TEST_PG` (любая база сервера; тесты создают и удаляют собственную). Без неё интеграционные тесты пропускаются.
+
+```powershell
+docker run -d --name cp-test-pg -e POSTGRES_PASSWORD=test -p 5433:5432 postgres:17
+$env:CAMPUSPASS_TEST_PG = "Host=localhost;Port=5433;Database=postgres;Username=postgres;Password=test"
+dotnet test tests/CampusPass.Api.Tests/CampusPass.Api.Tests.csproj
+docker rm -f cp-test-pg
+```
+
+Ожидается: все тесты пройдены, ни одного `Skipped`. В CI (`S08 Build and test`) используется сервис `postgres`. Идентичность задаётся заголовком `X-User` (`alice`, `bob`, `carol`), см. раздел 11 `PROJECT.md` и `api-examples.http`.
 
 ## S11: зависимости и контейнерный образ
 
