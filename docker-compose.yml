@@ -18,6 +18,8 @@ services:
       timeout: 4s
       start_period: 5s
       retries: 12
+    networks:
+      - campuspass_internal
 
   api:
     image: campuspass:local
@@ -41,6 +43,27 @@ services:
       timeout: 4s
       start_period: 10s
       retries: 12
+    networks:
+      - campuspass_internal
+      - campuspass_public
+
+  zap-anon:
+    image: ${ZAP_IMAGE:-zaproxy/zap-stable}
+    profiles: [dast]
+    depends_on:
+      api:
+        condition: service_healthy
+    volumes:
+      - ./dast:/zap/wrk:rw
+    working_dir: /zap/wrk
+    command: ["zap.sh", "-cmd", "-autorun", "/zap/wrk/plan-anon.yaml"]
+    networks:
+      - campuspass_internal
 
 volumes:
   campuspass-postgres-data:
+
+networks:
+  campuspass_internal:
+    internal: true
+  campuspass_public: {}
