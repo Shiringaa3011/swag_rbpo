@@ -8,6 +8,7 @@
 - [`design-decisions.md`](design-decisions.md) — проектные решения безопасности `D-*`
 - [`S06_EVIDENCE.md`](S06_EVIDENCE.md) — подтверждение серверной валидации мероприятия
 - [`api-examples.http`](api-examples.http) — примеры запросов к API (VS Code, REST Client)
+- [`S07_EVIDENCE.md`](S07_EVIDENCE.md) — цепочки подтверждения контроля доступа SR-01…SR-07
 - [`S09_EVIDENCE.md`](S09_EVIDENCE.md) — S09: проверка SAST и истории Git на секреты, первичные результаты и ограничения
 - [`S09_FINDINGS.md`](S09_FINDINGS.md) — S09: реестр решений и контекстных проверок
 - [`S11_EVIDENCE.md`](S11_EVIDENCE.md) — SBOM, SCA и проверка контейнерного образа
