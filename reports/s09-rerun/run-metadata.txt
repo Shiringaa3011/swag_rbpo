@@ -1,0 +1,15 @@
+﻿Source commit: de9ce5618cec628d66ef1844c2eab7c385aeca9e
+Branch: main
+Working tree before scans: only reports/s09-rerun/ untracked
+Git version: git version 2.52.0.windows.1
+Docker version: Docker version 29.1.2, build 890dcca
+Semgrep image: semgrep/semgrep:1.175.0 (digest sha256:b94b53d02fd4a022f9eac4e2af1380f5c3c4c21400e79d3336bdff1d1db5e796)
+Semgrep rules: p/csharp, p/security-audit (Semgrep Registry, network dependent), --metrics=off
+Semgrep scope: src, tests (tests excluded by default .semgrepignore); 24 files scanned, 30 rules run
+Semgrep exit code: 0 (0 findings, 1 PartialParsing warning at EventManagementController.cs:229)
+Gitleaks image: ghcr.io/gitleaks/gitleaks:v8.30.1 (digest sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f)
+Gitleaks command: git . --log-opts=--all --redact --report-format json
+Gitleaks scope: 32 commits without merge commits (43 total reachable from HEAD), ~746 KB
+Gitleaks exit code: 0 (no leaks found)
+UTC time of Gitleaks run: 2026-12-04T22:23Z
+Note: first Gitleaks attempt failed with exit code 126 (unknown flag --source); the corrected command is above.
