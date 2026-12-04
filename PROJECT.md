@@ -158,4 +158,39 @@ docker compose up --build --wait --wait-timeout 180
 
 Локальная сборка, тесты, параметры стенда и GitHub Actions описаны в `README.md`.
 
-**Реализовано к текущей точке:** ASP.NET Core Web API, PostgreSQL + EF Core с начальной миграцией, `GET /health`, `GET /info`, `GET /api/events`, Swagger/OpenAPI, многоэтапный непривилегированный образ, Compose-стенд, тесты и CI-свидетельства с привязкой к версии. Аутентификация, авторизация и регистрация участников — на следующих этапах.
+**Реализовано к текущей точке:** ASP.NET Core Web API, PostgreSQL + EF Core (миграции `InitialCreate`, `AddUsersAndRegistrations`), `GET /health`, `GET /info`, функциональное ядро (мероприятия, регистрации, список участников), учебная идентификация `X-User` и серверный контроль доступа (раздел 11), Swagger/OpenAPI, многоэтапный непривилегированный образ, Compose-стенд, тесты и CI-свидетельства с привязкой к версии.
+
+## 11. API, учебная идентификация и проверка требований
+
+**Идентификация.** Реальные пароли и сессии не реализованы (учебное ограничение). Личность задаётся заголовком `X-User` с логином из серверной таблицы `users`; сервер сам определяет идентификатор пользователя (`D-01`). Роль не хранится: право на действие определяется отношением пользователя к объекту. Демонстрационные пользователи: `alice`, `bob`, `carol`. Без заголовка или с неизвестным логином защищённые маршруты отвечают `401`. Это отличается от пункта «логин и пароль» в разделе 7: для учебного стенда он заменён справочником.
+
+**Маршруты.**
+
+| Метод и путь | Доступ | Результат |
+| --- | --- | --- |
+| `GET /api/events` | все; автор дополнительно видит свои черновики | список (`D-05`) |
+| `GET /api/events/{id}` | опубликованное всем, черновик только автору | `200` или `404` |
+| `POST /api/events` | аутентифицированный | `201`, черновик, автор из контекста |
+| `PUT /api/events/{id}` | только автор | `200`; чужое или отсутствующее — `404`; вместимость меньше числа регистраций — `409` |
+| `POST /api/events/{id}/publish` | только автор | `200` (идемпотентно); чужое — `404` |
+| `GET /api/events/{id}/registrations` | только автор | список активных регистраций; чужое — `404` |
+| `POST /api/events/{id}/registrations` | аутентифицированный | `201`; нет мероприятия или чужой черновик — `404`; свой черновик, начато, дубликат, нет мест — `409` |
+| `DELETE /api/registrations/{id}` | только владелец регистрации | `204`; чужая — `404`; повторная отмена — `409` |
+| `GET /api/registrations/my` | аутентифицированный | свои регистрации |
+
+Примеры запросов: `api-examples.http`.
+
+**Соответствие требований и автоматических проверок** (интеграционные тесты на PostgreSQL, `tests/CampusPass.Api.Tests/Integration/`; запуск описан в `README.md`):
+
+| Требование | Проверка |
+| --- | --- |
+| SR-01 | `AccessControlTests.OnlyAuthor_CanEditAndPublish_SR01` |
+| SR-02 | `AccessControlTests.ParticipantList_IsAvailableOnlyToAuthor_SR02` |
+| SR-03 | `AccessControlTests.OnlyOwner_CanCancelRegistration_SR03` |
+| SR-04 | `AccessControlTests.Registration_UsesAuthenticatedUser_NotIdFromRequest_SR04` |
+| SR-05 | `RegistrationConsistencyTests.LastPlace_GoesToExactlyOneOfTwoConcurrentUsers_SR05` |
+| SR-06 | `RegistrationConsistencyTests.SameUser_CannotHoldTwoActiveRegistrations_SR06` |
+| SR-07 | `AccessControlTests.Draft_IsHiddenFromOthers_ButVisibleToAuthor_SR07`, `EventValidationTests`, `EventVisibilityM3Tests` |
+| Идентификация | `AccessControlTests.ProtectedRoutes_RejectMissingAndUnknownIdentity_With401` |
+
+Все перечисленные тесты, кроме `EventValidationTests` и `EventVisibilityM3Tests`, требуют PostgreSQL (`CAMPUSPASS_TEST_PG`) и без него пропускаются. Свидетельством считается прогон CI конкретного commit. Тесты не доказывают отсутствие других дефектов доступа и всех гонок.
