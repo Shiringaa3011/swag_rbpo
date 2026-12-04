@@ -7,6 +7,7 @@
 - [`THREAD_MODEL.md`](THREAD_MODEL.md) — модель угроз `T-*`
 - [`design-decisions.md`](design-decisions.md) — проектные решения безопасности `D-*`
 - [`S06_EVIDENCE.md`](S06_EVIDENCE.md) — подтверждение серверной валидации мероприятия
+- [`S11_EVIDENCE.md`](S11_EVIDENCE.md) — SBOM, SCA и проверка контейнерного образа
 - [`S12_EVIDENCE.md`](S12_EVIDENCE.md) — DAST CampusPass и повторная проверка
 - [`findings-register.md`](findings-register.md) — единый реестр находок и пробелов проверок
 - [`automated-verification-chain.md`](automated-verification-chain.md) — цепочка DAST-исправления
@@ -57,3 +58,13 @@ docker compose exec api dotnet CampusPass.Api.dll --healthcheck
 - `S08 Container check` запускается вручную и проверяет Compose-стенд, HTTP-ответы, непривилегированного пользователя образа и отсутствие `.env` в контейнере.
 
 Фактический статус GitHub Actions подтверждается только прогоном после публикации изменений; локальные тесты его не заменяют.
+
+## S11: зависимости и контейнерный образ
+
+`S11 Supply-chain checks` создаёт CycloneDX SBOM, проверяет зависимости и образ на неиспраленные уязвимости уровней `HIGH` и `CRITICAL`, затем сохраняет результаты в артефакте GitHub Actions. Локальный запуск:
+
+```bash
+bash scripts/s11-scan.sh
+```
+
+Подробности, состав свидетельств и правило обработки находок — в [`S11_EVIDENCE.md`](S11_EVIDENCE.md).
