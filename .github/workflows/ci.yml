@@ -12,6 +12,20 @@ jobs:
   build-and-test:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: campuspass
+          POSTGRES_PASSWORD: campuspass-ci-only
+          POSTGRES_DB: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U campuspass"
+          --health-interval 5s
+          --health-timeout 4s
+          --health-retries 12
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -44,6 +58,9 @@ jobs:
         run: dotnet build tests/CampusPass.Api.Tests/CampusPass.Api.Tests.csproj --configuration Release --no-restore
 
       - name: Test
+        env:
+          # Интеграционные тесты (S07/EK3) создают и удаляют собственную базу.
+          CAMPUSPASS_TEST_PG: Host=localhost;Port=5432;Database=postgres;Username=campuspass;Password=campuspass-ci-only
         run: >
           dotnet test tests/CampusPass.Api.Tests/CampusPass.Api.Tests.csproj
           --configuration Release --no-build --no-restore
