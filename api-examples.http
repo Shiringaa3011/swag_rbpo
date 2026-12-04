@@ -1,0 +1,44 @@
+### REST Client (VS Code). Стенд: docker compose up --build --wait
+@host = http://localhost:8080
+@future = 2027-06-01T10:00:00Z
+
+### Публичный список (без входа)
+GET {{host}}/api/events
+
+### Создать черновик от имени alice (X-User: alice | bob | carol)
+POST {{host}}/api/events
+X-User: alice
+Content-Type: application/json
+
+{ "title": "Secure coding workshop", "description": "Demo", "startsAt": "{{future}}", "capacity": 2 }
+
+### Подставьте полученный id
+@eventId = 00000000-0000-0000-0000-000000000000
+
+### Чужой черновик: 404
+GET {{host}}/api/events/{{eventId}}
+X-User: bob
+
+### Опубликовать (только автор)
+POST {{host}}/api/events/{{eventId}}/publish
+X-User: alice
+
+### Регистрация bob (идентификатор пользователя в запросе не принимается)
+POST {{host}}/api/events/{{eventId}}/registrations
+X-User: bob
+
+### Список участников: только alice, у bob будет 404
+GET {{host}}/api/events/{{eventId}}/registrations
+X-User: alice
+
+### Мои регистрации
+GET {{host}}/api/registrations/my
+X-User: bob
+
+### Отмена своей регистрации (подставьте id регистрации)
+@registrationId = 00000000-0000-0000-0000-000000000000
+DELETE {{host}}/api/registrations/{{registrationId}}
+X-User: bob
+
+### Без X-User или с неизвестным логином: 401
+GET {{host}}/api/registrations/my

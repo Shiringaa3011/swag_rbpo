@@ -45,6 +45,7 @@ services:
       retries: 12
     networks:
       - campuspass_internal
+      - campuspass_public
 
   zap-anon:
     image: ${ZAP_IMAGE:-zaproxy/zap-stable}
@@ -65,3 +66,4 @@ volumes:
 networks:
   campuspass_internal:
     internal: true
+  campuspass_public: {}

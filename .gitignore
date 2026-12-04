@@ -7,3 +7,15 @@ Evidence/
 Publish/
 s12-evidence/
 dast/reports/*.json
+
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+*.log
+*.tmp
+
+coverage/
+*.coverage
