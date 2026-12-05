@@ -14,6 +14,7 @@
 - [`S12_EVIDENCE.md`](S12_EVIDENCE.md) — DAST CampusPass и повторная проверка
 - [`findings-register.md`](findings-register.md) — единый реестр находок и пробелов проверок
 - [`evidence-index.md`](evidence-index.md) — связи требований, проверок и первичных свидетельств
+- [`release-decision.md`](release-decision.md) — критерий допуска и решение по кандидату `ek3`
 - [`automated-verification-chain.md`](automated-verification-chain.md) — цепочка DAST-исправления
 - [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) — вклад участников
 - [`AI_USAGE.md`](AI_USAGE.md) — использование генеративного ИИ
