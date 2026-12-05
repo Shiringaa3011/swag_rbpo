@@ -56,8 +56,8 @@ public sealed class CampusPassFactory : WebApplicationFactory<Program>, IAsyncLi
             return;
 
         NpgsqlConnection.ClearAllPools();
-
-        await using var connection = new NpgsqlConnection(_adminConnectionString);
+        var adminBuilder = new NpgsqlConnectionStringBuilder(_adminConnectionString) { Database = "postgres" };
+        await using var connection = new NpgsqlConnection(adminBuilder.ConnectionString);
         await connection.OpenAsync();
         await using var command = connection.CreateCommand();
         command.CommandText = $"DROP DATABASE IF EXISTS \"{_databaseName}\" WITH (FORCE)";
