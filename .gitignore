@@ -5,7 +5,6 @@
 TestResults/
 Evidence/
 Publish/
-s12-evidence/
 dast/reports/*.json
 
 .vs/
