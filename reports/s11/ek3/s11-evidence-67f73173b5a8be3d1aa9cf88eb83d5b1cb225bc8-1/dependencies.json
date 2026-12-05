@@ -1,0 +1,2211 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a247d5-0695-700b-82dc-e77417d4f1b8",
+  "CreatedAt": "2026-12-05T20:11:12.91700374Z",
+  "ArtifactID": "sha256:6a8627310186cf12bdcd74031a8323dc7096db4e03cb8981df3eda7b52c1d8ac",
+  "ArtifactName": "/source",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/Shiringaa3011/swag_rbpo",
+    "Branch": "main",
+    "Commit": "67f73173b5a8be3d1aa9cf88eb83d5b1cb225bc8",
+    "CommitMsg": "Normalize S12 evidence formatting",
+    "Author": "293mya \u003c292maya@gmail.com\u003e",
+    "Committer": "293mya \u003c292maya@gmail.com\u003e"
+  },
+  "Results": [
+    {
+      "Target": "src/CampusPass.Api/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Design@10.0.0",
+          "Name": "Microsoft.EntityFrameworkCore.Design",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Design@10.0.0",
+            "UID": "29739616eba35aea"
+          },
+          "Version": "10.0.0",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.Build.Tasks.Core@17.14.28",
+            "Microsoft.Build.Utilities.Core@17.14.28",
+            "Microsoft.CodeAnalysis.CSharp@4.14.0",
+            "Microsoft.CodeAnalysis.CSharp.Workspaces@4.14.0",
+            "Microsoft.CodeAnalysis.Workspaces.MSBuild@4.14.0",
+            "Microsoft.Extensions.DependencyModel@10.0.0",
+            "Mono.TextTemplating@3.0.0",
+            "Newtonsoft.Json@13.0.3",
+            "Humanizer.Core@2.14.1",
+            "Microsoft.Build.Framework@17.14.28",
+            "Microsoft.EntityFrameworkCore.Relational@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 23
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql.EntityFrameworkCore.PostgreSQL@10.0.0",
+          "Name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@10.0.0",
+            "UID": "dc777e1d83fd977a"
+          },
+          "Version": "10.0.0",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Npgsql@10.0.0",
+            "Microsoft.EntityFrameworkCore@10.0.0",
+            "Microsoft.EntityFrameworkCore.Relational@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 24,
+              "EndLine": 34
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Swashbuckle.AspNetCore@10.2.3",
+          "Name": "Swashbuckle.AspNetCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Swashbuckle.AspNetCore@10.2.3",
+            "UID": "b93c6dc5e77ff690"
+          },
+          "Version": "10.2.3",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.Extensions.ApiDescription.Server@10.0.0",
+            "Swashbuckle.AspNetCore.Swagger@10.2.3",
+            "Swashbuckle.AspNetCore.SwaggerGen@10.2.3",
+            "Swashbuckle.AspNetCore.SwaggerUI@10.2.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 35,
+              "EndLine": 46
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Security.Cryptography.Pkcs@9.0.21",
+          "Name": "System.Security.Cryptography.Pkcs",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Security.Cryptography.Pkcs@9.0.21",
+            "UID": "67f6e9884d2923f7"
+          },
+          "Version": "9.0.21",
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 47,
+              "EndLine": 52
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Humanizer.Core@2.14.1",
+          "Name": "Humanizer.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Humanizer.Core@2.14.1",
+            "UID": "3b9b9b1eb5f1adff"
+          },
+          "Version": "2.14.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 53,
+              "EndLine": 57
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Build@17.7.2",
+          "Name": "Microsoft.Build",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Build@17.7.2",
+            "UID": "d5142ff1eb717cb2"
+          },
+          "Version": "17.7.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.Configuration.ConfigurationManager@9.0.0",
+            "System.Reflection.MetadataLoadContext@7.0.0",
+            "System.Security.Permissions@9.0.0",
+            "Microsoft.Build.Framework@17.14.28",
+            "Microsoft.NET.StringTools@17.14.28"
+          ],
+          "Locations": [
+            {
+              "StartLine": 58,
+              "EndLine": 69
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Build.Framework@17.14.28",
+          "Name": "Microsoft.Build.Framework",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Build.Framework@17.14.28",
+            "UID": "c323029294a5dfa"
+          },
+          "Version": "17.14.28",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 70,
+              "EndLine": 74
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Build.Tasks.Core@17.14.28",
+          "Name": "Microsoft.Build.Tasks.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Build.Tasks.Core@17.14.28",
+            "UID": "70ee6734cc5fa7cc"
+          },
+          "Version": "17.14.28",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.Configuration.ConfigurationManager@9.0.0",
+            "System.Formats.Nrbf@9.0.0",
+            "System.Resources.Extensions@9.0.0",
+            "System.Security.Cryptography.ProtectedData@9.0.0",
+            "Microsoft.Build.Framework@17.14.28",
+            "Microsoft.NET.StringTools@17.14.28",
+            "System.Security.Cryptography.Pkcs@9.0.21",
+            "Microsoft.Build.Utilities.Core@17.14.28",
+            "System.CodeDom@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 75,
+              "EndLine": 90
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Build.Utilities.Core@17.14.28",
+          "Name": "Microsoft.Build.Utilities.Core",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Build.Utilities.Core@17.14.28",
+            "UID": "1172b68f8975ac25"
+          },
+          "Version": "17.14.28",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Build.Framework@17.14.28",
+            "Microsoft.NET.StringTools@17.14.28",
+            "System.Configuration.ConfigurationManager@9.0.0",
+            "System.Security.Cryptography.ProtectedData@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 91,
+              "EndLine": 101
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.CodeAnalysis.Analyzers@3.11.0",
+          "Name": "Microsoft.CodeAnalysis.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.CodeAnalysis.Analyzers@3.11.0",
+            "UID": "5df7483d7ac5b542"
+          },
+          "Version": "3.11.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 102,
+              "EndLine": 106
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.CodeAnalysis.CSharp@4.14.0",
+          "Name": "Microsoft.CodeAnalysis.CSharp",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@4.14.0",
+            "UID": "43f22d1a08754b75"
+          },
+          "Version": "4.14.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.CodeAnalysis.Analyzers@3.11.0",
+            "Microsoft.CodeAnalysis.Common@4.14.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 115,
+              "EndLine": 123
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.CodeAnalysis.CSharp.Workspaces@4.14.0",
+          "Name": "Microsoft.CodeAnalysis.CSharp.Workspaces",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.CodeAnalysis.CSharp.Workspaces@4.14.0",
+            "UID": "f3bed18dcec21123"
+          },
+          "Version": "4.14.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Humanizer.Core@2.14.1",
+            "Microsoft.CodeAnalysis.Analyzers@3.11.0",
+            "Microsoft.CodeAnalysis.CSharp@4.14.0",
+            "Microsoft.CodeAnalysis.Common@4.14.0",
+            "Microsoft.CodeAnalysis.Workspaces.Common@4.14.0",
+            "System.Composition@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 124,
+              "EndLine": 136
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.CodeAnalysis.Common@4.14.0",
+          "Name": "Microsoft.CodeAnalysis.Common",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.CodeAnalysis.Common@4.14.0",
+            "UID": "121bfa455cf967fa"
+          },
+          "Version": "4.14.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.CodeAnalysis.Analyzers@3.11.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 107,
+              "EndLine": 114
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.CodeAnalysis.Workspaces.Common@4.14.0",
+          "Name": "Microsoft.CodeAnalysis.Workspaces.Common",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.CodeAnalysis.Workspaces.Common@4.14.0",
+            "UID": "1d935b27fe27bf82"
+          },
+          "Version": "4.14.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Humanizer.Core@2.14.1",
+            "Microsoft.CodeAnalysis.Analyzers@3.11.0",
+            "Microsoft.CodeAnalysis.Common@4.14.0",
+            "System.Composition@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 137,
+              "EndLine": 147
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.CodeAnalysis.Workspaces.MSBuild@4.14.0",
+          "Name": "Microsoft.CodeAnalysis.Workspaces.MSBuild",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.CodeAnalysis.Workspaces.MSBuild@4.14.0",
+            "UID": "f8ffe53844269496"
+          },
+          "Version": "4.14.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.CodeAnalysis.Workspaces.Common@4.14.0",
+            "Microsoft.Build.Tasks.Core@17.14.28",
+            "Newtonsoft.Json@13.0.3",
+            "System.CodeDom@9.0.0",
+            "System.Resources.Extensions@9.0.0",
+            "Microsoft.Build@17.7.2",
+            "System.Composition@9.0.0",
+            "System.Security.Cryptography.Pkcs@9.0.21",
+            "System.Security.Cryptography.ProtectedData@9.0.0",
+            "System.Windows.Extensions@9.0.0",
+            "Microsoft.Build.Utilities.Core@17.14.28",
+            "Microsoft.CodeAnalysis.Analyzers@3.11.0",
+            "System.Configuration.ConfigurationManager@9.0.0",
+            "System.Security.Permissions@9.0.0",
+            "Humanizer.Core@2.14.1",
+            "Microsoft.Build.Framework@17.14.28"
+          ],
+          "Locations": [
+            {
+              "StartLine": 148,
+              "EndLine": 170
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@10.0.0",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@10.0.0",
+            "UID": "f93be8c37a6dbc40"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore.Abstractions@10.0.0",
+            "Microsoft.EntityFrameworkCore.Analyzers@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 171,
+              "EndLine": 179
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@10.0.0",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@10.0.0",
+            "UID": "431df297bf73e328"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 180,
+              "EndLine": 184
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@10.0.0",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@10.0.0",
+            "UID": "7b4f3378350e176a"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 185,
+              "EndLine": 189
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@10.0.0",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@10.0.0",
+            "UID": "5c3b30885661f176"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 190,
+              "EndLine": 197
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.ApiDescription.Server@10.0.0",
+          "Name": "Microsoft.Extensions.ApiDescription.Server",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.ApiDescription.Server@10.0.0",
+            "UID": "239e25551571dba1"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 198,
+              "EndLine": 202
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyModel@10.0.0",
+          "Name": "Microsoft.Extensions.DependencyModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyModel@10.0.0",
+            "UID": "8c7ddc15b20d0c95"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 203,
+              "EndLine": 207
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.NET.StringTools@17.14.28",
+          "Name": "Microsoft.NET.StringTools",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.NET.StringTools@17.14.28",
+            "UID": "a96ee2db886a21b1"
+          },
+          "Version": "17.14.28",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 208,
+              "EndLine": 212
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.OpenApi@2.7.5",
+          "Name": "Microsoft.OpenApi",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.OpenApi@2.7.5",
+            "UID": "b37d9fab1c26021d"
+          },
+          "Version": "2.7.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 213,
+              "EndLine": 217
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Mono.TextTemplating@3.0.0",
+          "Name": "Mono.TextTemplating",
+          "Identifier": {
+            "PURL": "pkg:nuget/Mono.TextTemplating@3.0.0",
+            "UID": "d1b0426a96d3ebed"
+          },
+          "Version": "3.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.CodeDom@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 218,
+              "EndLine": 225
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Newtonsoft.Json@13.0.3",
+          "Name": "Newtonsoft.Json",
+          "Identifier": {
+            "PURL": "pkg:nuget/Newtonsoft.Json@13.0.3",
+            "UID": "6cc7e02932ea6da6"
+          },
+          "Version": "13.0.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 226,
+              "EndLine": 230
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql@10.0.0",
+          "Name": "Npgsql",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql@10.0.0",
+            "UID": "ec77867ef7a21709"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 231,
+              "EndLine": 235
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Swashbuckle.AspNetCore.Swagger@10.2.3",
+          "Name": "Swashbuckle.AspNetCore.Swagger",
+          "Identifier": {
+            "PURL": "pkg:nuget/Swashbuckle.AspNetCore.Swagger@10.2.3",
+            "UID": "a3f815dc3325b27c"
+          },
+          "Version": "10.2.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.OpenApi@2.7.5"
+          ],
+          "Locations": [
+            {
+              "StartLine": 236,
+              "EndLine": 243
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Swashbuckle.AspNetCore.SwaggerGen@10.2.3",
+          "Name": "Swashbuckle.AspNetCore.SwaggerGen",
+          "Identifier": {
+            "PURL": "pkg:nuget/Swashbuckle.AspNetCore.SwaggerGen@10.2.3",
+            "UID": "b769cf4ead1057d9"
+          },
+          "Version": "10.2.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Swashbuckle.AspNetCore.Swagger@10.2.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 244,
+              "EndLine": 251
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Swashbuckle.AspNetCore.SwaggerUI@10.2.3",
+          "Name": "Swashbuckle.AspNetCore.SwaggerUI",
+          "Identifier": {
+            "PURL": "pkg:nuget/Swashbuckle.AspNetCore.SwaggerUI@10.2.3",
+            "UID": "99bff9dce66fd28e"
+          },
+          "Version": "10.2.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 252,
+              "EndLine": 256
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.CodeDom@9.0.0",
+          "Name": "System.CodeDom",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.CodeDom@9.0.0",
+            "UID": "327c86ab045bf0dc"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 257,
+              "EndLine": 261
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Composition@9.0.0",
+          "Name": "System.Composition",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Composition@9.0.0",
+            "UID": "bb770286e9d1f9df"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.Composition.Hosting@9.0.0",
+            "System.Composition.Runtime@9.0.0",
+            "System.Composition.TypedParts@9.0.0",
+            "System.Composition.AttributedModel@9.0.0",
+            "System.Composition.Convention@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 262,
+              "EndLine": 273
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Composition.AttributedModel@9.0.0",
+          "Name": "System.Composition.AttributedModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Composition.AttributedModel@9.0.0",
+            "UID": "9b11d29857f9fafb"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 274,
+              "EndLine": 278
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Composition.Convention@9.0.0",
+          "Name": "System.Composition.Convention",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Composition.Convention@9.0.0",
+            "UID": "e9cba5fec997cce9"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.Composition.AttributedModel@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 279,
+              "EndLine": 286
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Composition.Hosting@9.0.0",
+          "Name": "System.Composition.Hosting",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Composition.Hosting@9.0.0",
+            "UID": "f234e52244fe9b60"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.Composition.Runtime@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 287,
+              "EndLine": 294
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Composition.Runtime@9.0.0",
+          "Name": "System.Composition.Runtime",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Composition.Runtime@9.0.0",
+            "UID": "49019d4aa08753dc"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 295,
+              "EndLine": 299
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Composition.TypedParts@9.0.0",
+          "Name": "System.Composition.TypedParts",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Composition.TypedParts@9.0.0",
+            "UID": "e417a104305c8d59"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.Composition.AttributedModel@9.0.0",
+            "System.Composition.Hosting@9.0.0",
+            "System.Composition.Runtime@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 300,
+              "EndLine": 309
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Configuration.ConfigurationManager@9.0.0",
+          "Name": "System.Configuration.ConfigurationManager",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Configuration.ConfigurationManager@9.0.0",
+            "UID": "e446218171fc032c"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.Security.Cryptography.ProtectedData@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 310,
+              "EndLine": 317
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Formats.Nrbf@9.0.0",
+          "Name": "System.Formats.Nrbf",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Formats.Nrbf@9.0.0",
+            "UID": "74a3fe534af72373"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 318,
+              "EndLine": 322
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Reflection.MetadataLoadContext@7.0.0",
+          "Name": "System.Reflection.MetadataLoadContext",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Reflection.MetadataLoadContext@7.0.0",
+            "UID": "c842ab17480f07c"
+          },
+          "Version": "7.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 323,
+              "EndLine": 327
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Resources.Extensions@9.0.0",
+          "Name": "System.Resources.Extensions",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Resources.Extensions@9.0.0",
+            "UID": "9af2601e2ac243c5"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.Formats.Nrbf@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 328,
+              "EndLine": 335
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Security.Cryptography.ProtectedData@9.0.0",
+          "Name": "System.Security.Cryptography.ProtectedData",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Security.Cryptography.ProtectedData@9.0.0",
+            "UID": "12e7e5dcca14e288"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 336,
+              "EndLine": 340
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Security.Permissions@9.0.0",
+          "Name": "System.Security.Permissions",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Security.Permissions@9.0.0",
+            "UID": "7e15a445bf6c8a49"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "System.Windows.Extensions@9.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 341,
+              "EndLine": 348
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Windows.Extensions@9.0.0",
+          "Name": "System.Windows.Extensions",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Windows.Extensions@9.0.0",
+            "UID": "75106441f150bccd"
+          },
+          "Version": "9.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 349,
+              "EndLine": 353
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    },
+    {
+      "Target": "tests/CampusPass.Api.Tests/packages.lock.json",
+      "Class": "lang-pkgs",
+      "Type": "nuget",
+      "Packages": [
+        {
+          "ID": "Microsoft.AspNetCore.Mvc.Testing@10.0.0",
+          "Name": "Microsoft.AspNetCore.Mvc.Testing",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.Mvc.Testing@10.0.0",
+            "UID": "68988bcb5da87ee0"
+          },
+          "Version": "10.0.0",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.AspNetCore.TestHost@10.0.0",
+            "Microsoft.Extensions.DependencyModel@10.0.0",
+            "Microsoft.Extensions.Hosting@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 15
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.InMemory@10.0.0",
+          "Name": "Microsoft.EntityFrameworkCore.InMemory",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.InMemory@10.0.0",
+            "UID": "d5e0a799c479dec0"
+          },
+          "Version": "10.0.0",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@10.0.0",
+            "Microsoft.Extensions.Caching.Memory@10.0.0",
+            "Microsoft.Extensions.Logging@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 16,
+              "EndLine": 26
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.NET.Test.Sdk@18.0.1",
+          "Name": "Microsoft.NET.Test.Sdk",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.NET.Test.Sdk@18.0.1",
+            "UID": "d2e5e7eb91c70044"
+          },
+          "Version": "18.0.1",
+          "Relationship": "direct",
+          "DependsOn": [
+            "Microsoft.CodeCoverage@18.0.1",
+            "Microsoft.TestPlatform.TestHost@18.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 27,
+              "EndLine": 36
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit@2.9.3",
+          "Name": "xunit",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit@2.9.3",
+            "UID": "9ef898af8d13463f"
+          },
+          "Version": "2.9.3",
+          "Relationship": "direct",
+          "DependsOn": [
+            "xunit.core@2.9.3",
+            "xunit.analyzers@1.18.0",
+            "xunit.assert@2.9.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 37,
+              "EndLine": 47
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.runner.visualstudio@3.1.5",
+          "Name": "xunit.runner.visualstudio",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.runner.visualstudio@3.1.5",
+            "UID": "ff1c447f534084f7"
+          },
+          "Version": "3.1.5",
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 48,
+              "EndLine": 53
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.AspNetCore.TestHost@10.0.0",
+          "Name": "Microsoft.AspNetCore.TestHost",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.AspNetCore.TestHost@10.0.0",
+            "UID": "d400d29376cc1261"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 54,
+              "EndLine": 58
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.CodeCoverage@18.0.1",
+          "Name": "Microsoft.CodeCoverage",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.CodeCoverage@18.0.1",
+            "UID": "98bac84e8c04cc3e"
+          },
+          "Version": "18.0.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 59,
+              "EndLine": 63
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore@10.0.0",
+          "Name": "Microsoft.EntityFrameworkCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore@10.0.0",
+            "UID": "c34398a40ff8f52"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Caching.Memory@10.0.0",
+            "Microsoft.Extensions.Logging@10.0.0",
+            "Microsoft.EntityFrameworkCore.Abstractions@10.0.0",
+            "Microsoft.EntityFrameworkCore.Analyzers@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 64,
+              "EndLine": 74
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Abstractions@10.0.0",
+          "Name": "Microsoft.EntityFrameworkCore.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@10.0.0",
+            "UID": "7dde5e706b4fdefa"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 75,
+              "EndLine": 79
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Analyzers@10.0.0",
+          "Name": "Microsoft.EntityFrameworkCore.Analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@10.0.0",
+            "UID": "568ff0b30b47eacb"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 80,
+              "EndLine": 84
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.EntityFrameworkCore.Relational@10.0.0",
+          "Name": "Microsoft.EntityFrameworkCore.Relational",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@10.0.0",
+            "UID": "c0a52df55f0a3754"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@10.0.0",
+            "Microsoft.Extensions.Caching.Memory@10.0.0",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0",
+            "Microsoft.Extensions.Logging@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 85,
+              "EndLine": 95
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.ApiDescription.Server@10.0.0",
+          "Name": "Microsoft.Extensions.ApiDescription.Server",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.ApiDescription.Server@10.0.0",
+            "UID": "55714d5b8a10abce"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 96,
+              "EndLine": 100
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Caching.Abstractions@10.0.0",
+          "Name": "Microsoft.Extensions.Caching.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Caching.Abstractions@10.0.0",
+            "UID": "9b29587030406d5d"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 101,
+              "EndLine": 108
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Caching.Memory@10.0.0",
+          "Name": "Microsoft.Extensions.Caching.Memory",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Caching.Memory@10.0.0",
+            "UID": "2e484a8a52c5f5ef"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.0",
+            "Microsoft.Extensions.Options@10.0.0",
+            "Microsoft.Extensions.Primitives@10.0.0",
+            "Microsoft.Extensions.Caching.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 109,
+              "EndLine": 120
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration@10.0.0",
+          "Name": "Microsoft.Extensions.Configuration",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration@10.0.0",
+            "UID": "9d67e7a7aba01485"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0",
+            "Microsoft.Extensions.Primitives@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 121,
+              "EndLine": 129
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.Abstractions@10.0.0",
+          "Name": "Microsoft.Extensions.Configuration.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.0",
+            "UID": "64b596e47c0d68e0"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 130,
+              "EndLine": 137
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.Binder@10.0.0",
+          "Name": "Microsoft.Extensions.Configuration.Binder",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.0",
+            "UID": "7bd5a99c02307d2f"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.0",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 138,
+              "EndLine": 146
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.CommandLine@10.0.0",
+          "Name": "Microsoft.Extensions.Configuration.CommandLine",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.CommandLine@10.0.0",
+            "UID": "5e2971d34080b04e"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.0",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 147,
+              "EndLine": 155
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.EnvironmentVariables@10.0.0",
+          "Name": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.EnvironmentVariables@10.0.0",
+            "UID": "e876a95476cdf03c"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.0",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 156,
+              "EndLine": 164
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.FileExtensions@10.0.0",
+          "Name": "Microsoft.Extensions.Configuration.FileExtensions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.FileExtensions@10.0.0",
+            "UID": "a84f6ce921b13c8e"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.0",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.0",
+            "Microsoft.Extensions.FileProviders.Physical@10.0.0",
+            "Microsoft.Extensions.Primitives@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 165,
+              "EndLine": 176
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.Json@10.0.0",
+          "Name": "Microsoft.Extensions.Configuration.Json",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.Json@10.0.0",
+            "UID": "9cb6cdbdb38a85d9"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0",
+            "Microsoft.Extensions.Configuration.FileExtensions@10.0.0",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.0",
+            "Microsoft.Extensions.Configuration@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 177,
+              "EndLine": 187
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Configuration.UserSecrets@10.0.0",
+          "Name": "Microsoft.Extensions.Configuration.UserSecrets",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Configuration.UserSecrets@10.0.0",
+            "UID": "4ab5930bc8944774"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0",
+            "Microsoft.Extensions.Configuration.Json@10.0.0",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.0",
+            "Microsoft.Extensions.FileProviders.Physical@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 188,
+              "EndLine": 198
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyInjection@10.0.0",
+          "Name": "Microsoft.Extensions.DependencyInjection",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.0",
+            "UID": "af3924f57c1287b3"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 199,
+              "EndLine": 206
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+          "Name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+            "UID": "96b6cb97fb3a3a4a"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 207,
+              "EndLine": 211
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.DependencyModel@10.0.0",
+          "Name": "Microsoft.Extensions.DependencyModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.DependencyModel@10.0.0",
+            "UID": "23e27822111c0712"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 212,
+              "EndLine": 216
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Diagnostics@10.0.0",
+          "Name": "Microsoft.Extensions.Diagnostics",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Diagnostics@10.0.0",
+            "UID": "142d56a47c51d7cc"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration@10.0.0",
+            "Microsoft.Extensions.Diagnostics.Abstractions@10.0.0",
+            "Microsoft.Extensions.Options.ConfigurationExtensions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 217,
+              "EndLine": 226
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Diagnostics.Abstractions@10.0.0",
+          "Name": "Microsoft.Extensions.Diagnostics.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Diagnostics.Abstractions@10.0.0",
+            "UID": "17af4d4b36e34df6"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+            "Microsoft.Extensions.Options@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 227,
+              "EndLine": 235
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.FileProviders.Abstractions@10.0.0",
+          "Name": "Microsoft.Extensions.FileProviders.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.FileProviders.Abstractions@10.0.0",
+            "UID": "f69df3d762d537f9"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 236,
+              "EndLine": 243
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.FileProviders.Physical@10.0.0",
+          "Name": "Microsoft.Extensions.FileProviders.Physical",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.FileProviders.Physical@10.0.0",
+            "UID": "6db5f838d7d61e98"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Primitives@10.0.0",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.0",
+            "Microsoft.Extensions.FileSystemGlobbing@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 244,
+              "EndLine": 253
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.FileSystemGlobbing@10.0.0",
+          "Name": "Microsoft.Extensions.FileSystemGlobbing",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.FileSystemGlobbing@10.0.0",
+            "UID": "ae14cbd5f4e71385"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 254,
+              "EndLine": 258
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Hosting@10.0.0",
+          "Name": "Microsoft.Extensions.Hosting",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Hosting@10.0.0",
+            "UID": "cc689067e83069d3"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Logging.Configuration@10.0.0",
+            "Microsoft.Extensions.Configuration@10.0.0",
+            "Microsoft.Extensions.DependencyInjection@10.0.0",
+            "Microsoft.Extensions.Options@10.0.0",
+            "Microsoft.Extensions.Configuration.CommandLine@10.0.0",
+            "Microsoft.Extensions.Configuration.UserSecrets@10.0.0",
+            "Microsoft.Extensions.FileProviders.Physical@10.0.0",
+            "Microsoft.Extensions.Logging.Debug@10.0.0",
+            "Microsoft.Extensions.Logging.EventLog@10.0.0",
+            "Microsoft.Extensions.Configuration.Binder@10.0.0",
+            "Microsoft.Extensions.Configuration.EnvironmentVariables@10.0.0",
+            "Microsoft.Extensions.Configuration.FileExtensions@10.0.0",
+            "Microsoft.Extensions.Configuration.Json@10.0.0",
+            "Microsoft.Extensions.Diagnostics@10.0.0",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.0",
+            "Microsoft.Extensions.Logging.Console@10.0.0",
+            "Microsoft.Extensions.Logging.EventSource@10.0.0",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+            "Microsoft.Extensions.Hosting.Abstractions@10.0.0",
+            "Microsoft.Extensions.Logging@10.0.0",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 259,
+              "EndLine": 287
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Hosting.Abstractions@10.0.0",
+          "Name": "Microsoft.Extensions.Hosting.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Hosting.Abstractions@10.0.0",
+            "UID": "4ff565fd4fad756"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+            "Microsoft.Extensions.Diagnostics.Abstractions@10.0.0",
+            "Microsoft.Extensions.FileProviders.Abstractions@10.0.0",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.0",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 288,
+              "EndLine": 299
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging@10.0.0",
+          "Name": "Microsoft.Extensions.Logging",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging@10.0.0",
+            "UID": "564a135621be2be"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection@10.0.0",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.0",
+            "Microsoft.Extensions.Options@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 300,
+              "EndLine": 309
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Abstractions@10.0.0",
+          "Name": "Microsoft.Extensions.Logging.Abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.0",
+            "UID": "5310cf513b4d0723"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 310,
+              "EndLine": 317
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Configuration@10.0.0",
+          "Name": "Microsoft.Extensions.Logging.Configuration",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.0",
+            "UID": "4029aa76905c694b"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Binder@10.0.0",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+            "Microsoft.Extensions.Logging@10.0.0",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.0",
+            "Microsoft.Extensions.Options@10.0.0",
+            "Microsoft.Extensions.Options.ConfigurationExtensions@10.0.0",
+            "Microsoft.Extensions.Configuration@10.0.0",
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 318,
+              "EndLine": 332
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Console@10.0.0",
+          "Name": "Microsoft.Extensions.Logging.Console",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Console@10.0.0",
+            "UID": "7096be7792e41a2d"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Logging@10.0.0",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.0",
+            "Microsoft.Extensions.Logging.Configuration@10.0.0",
+            "Microsoft.Extensions.Options@10.0.0",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 333,
+              "EndLine": 344
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.Debug@10.0.0",
+          "Name": "Microsoft.Extensions.Logging.Debug",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.Debug@10.0.0",
+            "UID": "b59681ae27e8bf77"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+            "Microsoft.Extensions.Logging@10.0.0",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 345,
+              "EndLine": 354
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.EventLog@10.0.0",
+          "Name": "Microsoft.Extensions.Logging.EventLog",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.EventLog@10.0.0",
+            "UID": "cc57c66dbbe1a051"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Logging@10.0.0",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.0",
+            "Microsoft.Extensions.Options@10.0.0",
+            "System.Diagnostics.EventLog@10.0.0",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 355,
+              "EndLine": 366
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Logging.EventSource@10.0.0",
+          "Name": "Microsoft.Extensions.Logging.EventSource",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Logging.EventSource@10.0.0",
+            "UID": "e4db374e05c8d625"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Options@10.0.0",
+            "Microsoft.Extensions.Primitives@10.0.0",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+            "Microsoft.Extensions.Logging@10.0.0",
+            "Microsoft.Extensions.Logging.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 367,
+              "EndLine": 378
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Options@10.0.0",
+          "Name": "Microsoft.Extensions.Options",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Options@10.0.0",
+            "UID": "9b54d3ad836346cf"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+            "Microsoft.Extensions.Primitives@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 379,
+              "EndLine": 387
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Options.ConfigurationExtensions@10.0.0",
+          "Name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.0",
+            "UID": "74014ebce725e7fd"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Configuration.Abstractions@10.0.0",
+            "Microsoft.Extensions.Configuration.Binder@10.0.0",
+            "Microsoft.Extensions.DependencyInjection.Abstractions@10.0.0",
+            "Microsoft.Extensions.Options@10.0.0",
+            "Microsoft.Extensions.Primitives@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 388,
+              "EndLine": 399
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.Extensions.Primitives@10.0.0",
+          "Name": "Microsoft.Extensions.Primitives",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.Extensions.Primitives@10.0.0",
+            "UID": "e8b734104e4e61ad"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 400,
+              "EndLine": 404
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.OpenApi@2.7.5",
+          "Name": "Microsoft.OpenApi",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.OpenApi@2.7.5",
+            "UID": "42e24ae39d944631"
+          },
+          "Version": "2.7.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 405,
+              "EndLine": 409
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.TestPlatform.ObjectModel@18.0.1",
+          "Name": "Microsoft.TestPlatform.ObjectModel",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.TestPlatform.ObjectModel@18.0.1",
+            "UID": "4877caeb557ee527"
+          },
+          "Version": "18.0.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 410,
+              "EndLine": 414
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Microsoft.TestPlatform.TestHost@18.0.1",
+          "Name": "Microsoft.TestPlatform.TestHost",
+          "Identifier": {
+            "PURL": "pkg:nuget/Microsoft.TestPlatform.TestHost@18.0.1",
+            "UID": "67c4e6417dc3003f"
+          },
+          "Version": "18.0.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.TestPlatform.ObjectModel@18.0.1",
+            "Newtonsoft.Json@13.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 415,
+              "EndLine": 423
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Newtonsoft.Json@13.0.3",
+          "Name": "Newtonsoft.Json",
+          "Identifier": {
+            "PURL": "pkg:nuget/Newtonsoft.Json@13.0.3",
+            "UID": "565d60ca08ea2395"
+          },
+          "Version": "13.0.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 424,
+              "EndLine": 428
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql@10.0.0",
+          "Name": "Npgsql",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql@10.0.0",
+            "UID": "9ac83adfc5d2b8ef"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.Logging.Abstractions@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 429,
+              "EndLine": 436
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Npgsql.EntityFrameworkCore.PostgreSQL@10.0.0",
+          "Name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "Identifier": {
+            "PURL": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@10.0.0",
+            "UID": "2f11a10a9c2f0ac6"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.EntityFrameworkCore@10.0.0",
+            "Microsoft.EntityFrameworkCore.Relational@10.0.0",
+            "Npgsql@10.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 437,
+              "EndLine": 446
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Swashbuckle.AspNetCore@10.2.3",
+          "Name": "Swashbuckle.AspNetCore",
+          "Identifier": {
+            "PURL": "pkg:nuget/Swashbuckle.AspNetCore@10.2.3",
+            "UID": "69790618763871a8"
+          },
+          "Version": "10.2.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.Extensions.ApiDescription.Server@10.0.0",
+            "Swashbuckle.AspNetCore.Swagger@10.2.3",
+            "Swashbuckle.AspNetCore.SwaggerGen@10.2.3",
+            "Swashbuckle.AspNetCore.SwaggerUI@10.2.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 447,
+              "EndLine": 457
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Swashbuckle.AspNetCore.Swagger@10.2.3",
+          "Name": "Swashbuckle.AspNetCore.Swagger",
+          "Identifier": {
+            "PURL": "pkg:nuget/Swashbuckle.AspNetCore.Swagger@10.2.3",
+            "UID": "32596d6ab55c2e29"
+          },
+          "Version": "10.2.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Microsoft.OpenApi@2.7.5"
+          ],
+          "Locations": [
+            {
+              "StartLine": 458,
+              "EndLine": 465
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Swashbuckle.AspNetCore.SwaggerGen@10.2.3",
+          "Name": "Swashbuckle.AspNetCore.SwaggerGen",
+          "Identifier": {
+            "PURL": "pkg:nuget/Swashbuckle.AspNetCore.SwaggerGen@10.2.3",
+            "UID": "ad976f895ae429e"
+          },
+          "Version": "10.2.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "Swashbuckle.AspNetCore.Swagger@10.2.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 466,
+              "EndLine": 473
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "Swashbuckle.AspNetCore.SwaggerUI@10.2.3",
+          "Name": "Swashbuckle.AspNetCore.SwaggerUI",
+          "Identifier": {
+            "PURL": "pkg:nuget/Swashbuckle.AspNetCore.SwaggerUI@10.2.3",
+            "UID": "c2742cfd5daefd6d"
+          },
+          "Version": "10.2.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 474,
+              "EndLine": 478
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "System.Diagnostics.EventLog@10.0.0",
+          "Name": "System.Diagnostics.EventLog",
+          "Identifier": {
+            "PURL": "pkg:nuget/System.Diagnostics.EventLog@10.0.0",
+            "UID": "a6cbc5c65e18d90d"
+          },
+          "Version": "10.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 479,
+              "EndLine": 483
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.abstractions@2.0.3",
+          "Name": "xunit.abstractions",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.abstractions@2.0.3",
+            "UID": "3e0f9be78c7861a6"
+          },
+          "Version": "2.0.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 484,
+              "EndLine": 488
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.analyzers@1.18.0",
+          "Name": "xunit.analyzers",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.analyzers@1.18.0",
+            "UID": "954e393c7912abe2"
+          },
+          "Version": "1.18.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 489,
+              "EndLine": 493
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.assert@2.9.3",
+          "Name": "xunit.assert",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.assert@2.9.3",
+            "UID": "f3a3bd92aad57b9f"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 494,
+              "EndLine": 498
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.core@2.9.3",
+          "Name": "xunit.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.core@2.9.3",
+            "UID": "181257bb9a24d9ee"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.extensibility.core@2.9.3",
+            "xunit.extensibility.execution@2.9.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 499,
+              "EndLine": 507
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.extensibility.core@2.9.3",
+          "Name": "xunit.extensibility.core",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.extensibility.core@2.9.3",
+            "UID": "1210e4ec7ae3f5c5"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.abstractions@2.0.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 508,
+              "EndLine": 515
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        },
+        {
+          "ID": "xunit.extensibility.execution@2.9.3",
+          "Name": "xunit.extensibility.execution",
+          "Identifier": {
+            "PURL": "pkg:nuget/xunit.extensibility.execution@2.9.3",
+            "UID": "b749976ac56d1611"
+          },
+          "Version": "2.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "xunit.extensibility.core@2.9.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 516,
+              "EndLine": 523
+            }
+          ],
+          "AnalyzedBy": "nuget"
+        }
+      ]
+    }
+  ]
+}

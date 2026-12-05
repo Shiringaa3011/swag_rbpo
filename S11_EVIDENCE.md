@@ -12,7 +12,7 @@ S11 проверяет состав CampusPass и опубликованный �
 - `image-digest.txt` — digest собранного образа, если Docker его назначил;
 - `run-info.txt` — commit и идентификаторы запуска GitHub Actions.
 
-Артефакты хранятся 30 дней. Каталог `Evidence/` игнорируется Git, чтобы в историю не попадали результаты, относящиеся к другой версии исходников. Для commit `dad48976086fdf6f04864c621e43705c3e54291e` [S11 Supply-chain checks](https://github.com/Shiringaa3011/swag_rbpo/actions/runs/47438366630) успешно сформировал и загрузил такой артефакт.
+Артефакты GitHub Actions хранятся 30 дней. Для финального commit `67f73173b5a8be3d1aa9cf88eb83d5b1cb225bc8` [S11 Supply-chain checks](https://github.com/Shiringaa3011/swag_rbpo/actions/runs/47563812007) успешно сформировал артефакт; его копия сохранена в `reports/s11/ek3/`.
 
 ## Правило решения
 
@@ -24,7 +24,7 @@ Trivy проверяет зависимости и образ отдельно. 
 
 | ID | Источник | Решение | Повторная проверка |
 | --- | --- | --- | --- |
-| S11-F01 | Локальный стартовый S11 нашёл шесть `HIGH` в runtime-образе .NET 10.0.13: CVE-2026-109518 и CVE/GHSA в .NET runtime. | Runtime обновлён до закреплённого `mcr.microsoft.com/dotnet/aspnet:10.0.15`, содержащего доступные исправления. | [Прогон S11](https://github.com/Shiringaa3011/swag_rbpo/actions/runs/47438366630) для `dad4897` завершился успешно: `HIGH`/`CRITICAL` не остались неисправленными. |
+| S11-F01 | Локальный стартовый S11 нашёл шесть `HIGH` в runtime-образе .NET 10.0.13: CVE-2026-109518 и CVE/GHSA в .NET runtime. | Runtime обновлён до закреплённого `mcr.microsoft.com/dotnet/aspnet:10.0.15`, содержащего доступные исправления. | [Прогон S11](https://github.com/Shiringaa3011/swag_rbpo/actions/runs/47563812007) для `67f7317` завершился успешно: `HIGH`/`CRITICAL` не остались неисправленными. |
 
 ## Инструменты и границы
 
