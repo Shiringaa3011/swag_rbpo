@@ -37,7 +37,7 @@ jobs:
   - type: report
     parameters:
       template: traditional-json
-      reportDir: /zap/wrk/reports
+      reportDir: /evidence/s12/final
       reportFile: anon.json
       reportTitle: CampusPass anonymous DAST
       displayReport: false

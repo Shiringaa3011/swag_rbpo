@@ -55,8 +55,11 @@ services:
         condition: service_healthy
     volumes:
       - ./dast:/zap/wrk:rw
+      - ./reports:/evidence:rw
     working_dir: /zap/wrk
-    command: ["zap.sh", "-cmd", "-autorun", "/zap/wrk/plan-anon.yaml"]
+    # The scanner runs in an internal-only network. -silent prevents ZAP's
+    # optional call-home requests from being recorded as scan transport errors.
+    command: ["zap.sh", "-silent", "-cmd", "-autorun", "/zap/wrk/plan-anon.yaml"]
     networks:
       - campuspass_internal
   zap-auth:
@@ -67,8 +70,9 @@ services:
         condition: service_healthy
     volumes:
       - ./dast:/zap/wrk:rw
+      - ./reports:/evidence:rw
     working_dir: /zap/wrk
-    command: ["zap.sh","-cmd","-autorun","/zap/wrk/plan-auth.yaml"]
+    command: ["zap.sh", "-silent", "-cmd", "-autorun", "/zap/wrk/plan-auth.yaml"]
     networks:
       - campuspass_internal
 
@@ -80,5 +84,3 @@ networks:
   campuspass_internal:
     internal: true
   campuspass_public: {}
-
-  

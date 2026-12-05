@@ -30,7 +30,7 @@ jobs:
   - type: report
     parameters:
       template: traditional-json
-      reportDir: /zap/wrk/reports
+      reportDir: /evidence/s12/final
       reportFile: auth.json
       reportTitle: "CampusPass authenticated DAST"
       displayReport: false
