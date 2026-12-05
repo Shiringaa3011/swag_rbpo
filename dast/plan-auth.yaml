@@ -1,0 +1,36 @@
+env:
+  contexts:
+    - name: campuspass
+      urls: ["http://api:8080"]
+      includePaths:
+        - 'http://api:8080/(health|info|api/events.*|api/registrations/my)'
+  parameters:
+    failOnError: true
+    failOnWarning: true
+    progressToStdout: true
+jobs:
+  - type: requestor
+    name: auth-alice
+    #parameters: { user: "" }
+    requests:
+      - { url: "http://api:8080/api/events",           method: GET, headers: ["X-User: alice"], responseCode: 200 }
+      - { url: "http://api:8080/api/registrations/my", method: GET, headers: ["X-User: alice"], responseCode: 200 }
+  - type: requestor
+    name: auth-bob
+    requests:
+      - { url: "http://api:8080/api/events",           method: GET, headers: ["X-User: bob"],   responseCode: 200 }
+      - { url: "http://api:8080/api/registrations/my", method: GET, headers: ["X-User: bob"],   responseCode: 200 }
+  - type: requestor
+    name: negative-no-identity
+    requests:
+      - { url: "http://api:8080/api/registrations/my", method: GET, responseCode: 401 }
+      - { url: "http://api:8080/api/registrations/my", method: GET, headers: ["X-User: mallory"], responseCode: 401 }
+  - type: passiveScan-wait
+    parameters: { maxDuration: 2 }
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk/reports
+      reportFile: auth.json
+      reportTitle: "CampusPass authenticated DAST"
+      displayReport: false
