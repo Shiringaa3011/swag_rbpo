@@ -1,0 +1,14 @@
+﻿
+== S12 authenticated pass (passive, GET only) ==
+date: 2026-12-05 20:34 +03:00
+commit: d3a02da54dfdc78639ec7551d5227b05ec9e9526
+worktree_clean: yes
+plan: dast/plan-auth.yaml
+command: docker compose up -d --build --wait; docker compose --profile dast run --rm zap-auth
+zap_image: zaproxy/zap-stable
+zap_image_id: sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c
+zap_image_digest: zaproxy/zap-stable@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c
+identities: alice, bob (header X-User); negative: no header, unknown login (expected 401)
+exit_code: 0
+alerts_total: 0
+report: reports/s12/auth.json
