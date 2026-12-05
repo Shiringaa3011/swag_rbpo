@@ -10,10 +10,10 @@
 - [`api-examples.http`](api-examples.http) — примеры запросов к API (VS Code, REST Client)
 - [`S07_EVIDENCE.md`](S07_EVIDENCE.md) — цепочки подтверждения контроля доступа SR-01…SR-07
 - [`S09_EVIDENCE.md`](S09_EVIDENCE.md) — S09: проверка SAST и истории Git на секреты, первичные результаты и ограничения
-- [`S09_FINDINGS.md`](S09_FINDINGS.md) — S09: реестр решений и контекстных проверок
 - [`S11_EVIDENCE.md`](S11_EVIDENCE.md) — SBOM, SCA и проверка контейнерного образа
 - [`S12_EVIDENCE.md`](S12_EVIDENCE.md) — DAST CampusPass и повторная проверка
 - [`findings-register.md`](findings-register.md) — единый реестр находок и пробелов проверок
+- [`evidence-index.md`](evidence-index.md) — связи требований, проверок и первичных свидетельств
 - [`automated-verification-chain.md`](automated-verification-chain.md) — цепочка DAST-исправления
 - [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) — вклад участников
 - [`AI_USAGE.md`](AI_USAGE.md) — использование генеративного ИИ
